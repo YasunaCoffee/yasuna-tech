@@ -9,6 +9,7 @@ tags:
   - 個人開発
   - AITuber
 draft: false
+description: "2025年7月時点での、yasunaの個人活動まとめです。AITuberぶつぶつシステムやAI Podcastersなど、作ってきたものと使った技術を時系列で並べた自己紹介。noteの同名記事からの移植です。"
 ---
 
 <p class="note-ribbon">この記事はAIエージェントと執筆しています</p>

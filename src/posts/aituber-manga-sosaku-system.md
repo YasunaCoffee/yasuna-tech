@@ -10,6 +10,7 @@ tags:
   - 個人開発
   - AI
 draft: false
+description: "AITuberの仕組みを配信ではなく漫画制作に使ってみた話。ストーリーづくりから漫画生成まですべてAIが行うAI漫画「AITuberぎゃるず」と、その創作システムを紹介します。noteの同名記事からの移植です。"
 ---
 
 <p class="note-ribbon">この記事はAIエージェントと執筆しています</p>

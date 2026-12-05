@@ -11,6 +11,7 @@ tags:
   - 静的サイト
   - Cursor
 draft: false
+description: "Deno + Lume + Simple Blogテーマで技術ブログを立ち上げた記録。フォルダ構成、GitHub Pagesのパスを直すbase_pathプラグイン、OGP・サムネイルの自動生成、フィード本文のURL補正、GitHub Actionsでのデプロイまで、再現の手がかりになるように書きました。"
 ---
 
 <p class="note-ribbon">この記事はAIエージェントと執筆しています</p>
