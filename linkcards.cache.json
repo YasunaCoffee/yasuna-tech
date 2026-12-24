@@ -187,5 +187,12 @@
     "description": "Translation model with 0.9B parameters. Download, explore files and run it on Hugging Face.",
     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/pfnet/plamo-3-translate-0.8b-GGUF.png",
     "siteName": "huggingface.co"
+  },
+  "https://x.com/yasun_ai/status/2135355156460101806": {
+    "url": "https://x.com/yasun_ai/status/2135355156460101806",
+    "title": "X",
+    "description": "",
+    "image": "",
+    "siteName": "x.com"
   }
 }
