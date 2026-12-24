@@ -28,7 +28,7 @@ image: "/img/stargazy/feature-graphic.png"
 いま **Androidのテスターを絶賛募集中** です。読んで気になったらぜひ！（iPhone版は準備中です。もう少しお待ちください）
 
 ```linkcard
-https://stargazy.suyasuya.me/testers/
+https://stargazy.suyasuya.me/
 ```
 
 少し長いので、気になるところだけ読んでもらっても大丈夫です。
@@ -192,15 +192,9 @@ https://buymeacoffee.com/yasunacoffee
 2. テスト参加ページで「テスターになる」を押す
 3. Google Playからインストールして、**14日間そのまま入れておく**
 
-感想は、あればうれしいですが、なくても大丈夫です。入れておいてもらえるだけでとても助かります。リンクと手順は下のページにまとめています。
+感想は、あればうれしいですが、なくても大丈夫です。入れておいてもらえるだけでとても助かります。下のページから、テスター募集のページに進めます。
 
 ![stargazyのテスター募集のバナー](/img/stargazy/og-testers.png)
-
-```linkcard
-https://stargazy.suyasuya.me/testers/
-```
-
-iPhoneの人やアプリの中身をもう少し見たい人は、紹介ページをどうぞ。
 
 ```linkcard
 https://stargazy.suyasuya.me/
