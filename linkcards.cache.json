@@ -2,7 +2,7 @@
   "https://muilab.com/": {
     "url": "https://muilab.com/",
     "title": "mui Lab",
-    "description": "mui Lab is a calm technology™ startup based in Kyoto, Japan. Our aim is to create harmony among technology, people and nature.",
+    "description": "mui Labは京都に拠点を置くスタートアップです。Calm Technology™の設計思想に基づき、人と人、人と自然が調和する暮らしを実現するための製品やサービスを開発しています。",
     "image": "https://muilab.com/image/common/og.jpg",
     "siteName": "mui Lab"
   },
@@ -10,7 +10,7 @@
     "url": "https://remarkable.com/",
     "title": "reMarkable: The Paper Tablets for Focused Work",
     "description": "Experience the power of focused work. reMarkable’s paper tablets and accessories provide a dedicated space for your notes, documents, and ideas, free from no...",
-    "image": "https://cdn.sanity.io/images/xpujt61d/production/59cad973950c0d1b88516159950dff94e2bf73d4-2400x1260.png",
+    "image": "https://cdn.sanity.io/images/xpujt61d/production/59cad973950c0d1b88516159950dff94e2bf73d4-2400x1260.png?fit=max&w=1200&fm=jpg&q=75",
     "siteName": "remarkable.com"
   },
   "https://mudita.com/": {
@@ -85,17 +85,17 @@
   },
   "https://openai.com/ja-JP/index/devday-2026-recap/": {
     "url": "https://openai.com/ja-JP/index/devday-2026-recap/",
-    "title": "openai.com",
-    "description": "",
-    "image": "",
-    "siteName": "openai.com"
+    "title": "DevDay 2026 の振り返り",
+    "description": "OpenAI DevDay 2026 の 20 を超える発表をご紹介。GPT-6 Astra、ChatGPT、Codex、API、セキュリティ、開発者向けの新しいツールなどをご覧ください。",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6elORm6Tf9SptdH3mlnJBW/a0bea759a911cd9f04afe135835063bc/DevDay_Blog_ArtCard_16x9.png?w=1600&h=900&fit=fill",
+    "siteName": "OpenAI"
   },
   "https://x.com/GOROman/status/2105067908565221696": {
     "url": "https://x.com/GOROman/status/2105067908565221696",
-    "title": "NULL=RUN (@GOROman) on X",
-    "description": "I tried running a Super Mario-style game built with Codex on the @modretro Chromatic I got at #OpenAIDevDay!\n\n@OpenAIDevs @pvncher",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2105067835492036608/img/ueHMAkiP026G96BL?format=webp&name=large",
-    "siteName": "X (formerly Twitter)"
+    "title": "X",
+    "description": "",
+    "image": "",
+    "siteName": "x.com"
   },
   "https://modretro.com/products/chromatic-tetris-bundle": {
     "url": "https://modretro.com/products/chromatic-tetris-bundle",
@@ -106,10 +106,10 @@
   },
   "https://x.com/modretro/status/2105010501306708337": {
     "url": "https://x.com/modretro/status/2105010501306708337",
-    "title": "ModRetro (@modretro) on X",
-    "description": "ModRetro and @OpenAI are collaborating on game creation for the Chromatic. \n\nThis partnership brings together ModRetro’s handheld hardware and Codex, OpenAI’s coding agent.",
-    "image": "https://pbs.twimg.com/media/HTaU0HYaUAEVN1d?format=webp&name=large",
-    "siteName": "X (formerly Twitter)"
+    "title": "X",
+    "description": "",
+    "image": "",
+    "siteName": "x.com"
   },
   "https://support.modretro.com/en_us/chromatic-devday-edition-quickstart-guid-By1iOlcMg": {
     "url": "https://support.modretro.com/en_us/chromatic-devday-edition-quickstart-guid-By1iOlcMg",
@@ -150,7 +150,7 @@
     "url": "https://github.com/php/php-src/blob/php-8.5.12/NEWS",
     "title": "php-src/NEWS at php-8.5.12 · php/php-src",
     "description": "The PHP Interpreter. Contribute to php/php-src development by creating an account on GitHub.",
-    "image": "https://opengraph.githubassets.com/506f44285eee54b50358bb7f7b5144e95cb23d6ab67edb20b978c3917c575059/php/php-src",
+    "image": "https://opengraph.githubassets.com/fe7ac18c8a198cfad8032a0d62b2d8ad86bcfe1a38ca29ae9ff6ceb79ac4e9de/php/php-src",
     "siteName": "GitHub"
   },
   "https://ubuntu.com/security/CVE-2026-109618": {
@@ -159,5 +159,26 @@
     "description": "Ubuntu is an open source software operating system that runs from the desktop, to the cloud, to all your internet connected things.",
     "image": "https://assets.ubuntu.com/v1/47f12466-og_%20ubuntu.png",
     "siteName": "Ubuntu"
+  },
+  "https://stargazy.suyasuya.me/testers/": {
+    "url": "https://stargazy.suyasuya.me/testers/",
+    "title": "Androidテスター募集｜stargazy",
+    "description": "stargazy の Android 版のテスターを募集しています。Googleグループに参加して、Google Play のテストに参加できます。",
+    "image": "https://stargazy.suyasuya.me/img/og-testers.png?v=51a76b87",
+    "siteName": "stargazy"
+  },
+  "https://buymeacoffee.com/yasunacoffee": {
+    "url": "https://buymeacoffee.com/yasunacoffee",
+    "title": "yasuna | Stargazy",
+    "description": "こんにちは！yasuna です 🥧「stargazy」という英単語アプリを、ひとりで作っています。📄 その日に話題のAI論文を読んで👆 知らない単語をタップすると📚 その文ごと、自分だけの単語帳に入ります論文の英語が、ちょっとずつ読めるようになる。そんな毎日を目指しています。アプリはぜんぶの機能が無料で楽しめますよ 🥧コーヒー1杯ぶんの応援は、サーバー代と開発のおともになります。—Hi, I'm",
+    "image": "https://cdn.buymeacoffee.com/opengraph/images/12031064/1/og_15242031_1794663611.jpg",
+    "siteName": "Buy Me a Coffee"
+  },
+  "https://stargazy.suyasuya.me/": {
+    "url": "https://stargazy.suyasuya.me/",
+    "title": "stargazy：話題のAI論文で英単語を学ぼう",
+    "description": "Hugging Face Papersのランキングで話題のAI論文を見つけて、知らない単語はタップで単語帳へ。論文の一文がそのまま用例になる英単語アプリ（iOS / Android）。",
+    "image": "https://stargazy.suyasuya.me/img/og.png?v=f5e9426e",
+    "siteName": "stargazy"
   }
 }

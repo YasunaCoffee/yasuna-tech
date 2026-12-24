@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1020" viewBox="0 0 1000 1020" role="img" aria-labelledby="title desc">
+  <title id="title">stargazyのクリーンアーキテクチャ</title>
+  <desc id="desc">中心からDomain、UseCases、Interface Adapters、Frameworks and Driversの同心円。ソースコードの依存は外側から内側へ向かう。Compositionが具体実装を組み立てる。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1 1 L 11 6 L 1 11 Z" fill="#202333"/></marker>
+  </defs>
+  <rect width="1000" height="1020" rx="24" fill="#ffffff"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif" fill="#202333" text-anchor="middle">
+    <text x="500" y="47" font-size="28" font-weight="700">stargazy · Clean Architecture</text>
+    <circle cx="500" cy="440" r="360" fill="#e9edf4" stroke="#202333" stroke-width="2"/>
+    <circle cx="500" cy="440" r="280" fill="#d5edf4" stroke="#202333" stroke-width="2"/>
+    <circle cx="500" cy="440" r="200" fill="#ffe39b" stroke="#202333" stroke-width="2"/>
+    <circle cx="500" cy="440" r="112" fill="#f5b8c8" stroke="#202333" stroke-width="2"/>
+    <text x="500" y="114" font-size="21" font-weight="700">Frameworks &amp; Drivers</text>
+    <text x="500" y="141" font-size="16">SwiftUI · Hono · Cloudflare · D1 · UserDefaults</text>
+    <text x="500" y="194" font-size="21" font-weight="700">Interface Adapters</text>
+    <text x="500" y="221" font-size="16">Presentation / API · Repository / Gateway 実装</text>
+    <text x="500" y="279" font-size="24" font-weight="700">UseCases</text>
+    <text x="500" y="309" font-size="17">操作の流れ・ポート</text>
+    <text x="500" y="427" font-size="29" font-weight="700">Domain</text>
+    <text x="500" y="462" font-size="19">業務ルール・値・集約</text>
+    <text x="500" y="490" font-size="15">PersonalLibrary · DrillSession</text>
+    <path d="M 733 673 L 590 530" fill="none" stroke="#ffffff" stroke-width="11"/>
+    <path d="M 733 673 L 590 530" fill="none" stroke="#202333" stroke-width="4" marker-end="url(#arrow)"/>
+    <rect x="601" y="691" width="184" height="36" rx="18" fill="#ffffff"/>
+    <text x="693" y="715" font-size="17" font-weight="700">依存は内側へ</text>
+    <text x="500" y="849" font-size="19" font-weight="700">外側の実装が、内側で定義したポートを実装する</text>
+    <text x="500" y="880" font-size="16">例：JSONRepository → LibraryRepository ← LibraryUseCases</text>
+    <rect x="110" y="911" width="780" height="72" rx="16" fill="#f3f0fa" stroke="#8c81b5"/>
+    <text x="500" y="941" font-size="19" font-weight="700">Composition：具体実装を選び、依存を注入する</text>
+    <text x="500" y="969" font-size="16">AppComposition.swift / backend/src/composition</text>
+  </g>
+</svg>
