@@ -63,6 +63,32 @@ https://stargazy.suyasuya.me/
 
 <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><img src="/img/stargazy/shot-01-rankings.webp" alt="ランキング画面" style="width:23%;height:auto" loading="lazy"><img src="/img/stargazy/shot-02-tap-a-word.webp" alt="単語をタップして単語帳へ入れる画面" style="width:23%;height:auto" loading="lazy"><img src="/img/stargazy/shot-03-vocabulary.webp" alt="単語帳の画面" style="width:23%;height:auto" loading="lazy"><img src="/img/stargazy/shot-04-drill.webp" alt="ドリルの画面" style="width:23%;height:auto" loading="lazy"></div>
 
+# 中身はどうなってるの？
+
+技術的な構成はこうなっています。
+
+![stargazyの構成図。スマホの中にアプリ・端末内のデータ・オンデバイス翻訳があり、CloudflareのAPIとD1、Hugging Face Papers、Claude APIとつながっている](/img/stargazy/architecture.svg)
+
+### アプリ（iOS / Android）
+
+iOSはSwiftUI、AndroidはKotlinとJetpack Composeで、それぞれネイティブで書いています。単語帳やブックマークなどのデータは端末の中に保存します。
+
+オンデバイス翻訳は、**llama.cpp** をアプリに組み込んで、**PLaMo 3 Translate** のGGUF版を動かしています。iOSとAndroidで同じリビジョンのllama.cppを使っていて、AndroidはJNI（C++）経由で呼んでいます。
+
+### サーバー（Cloudflare Workers + D1）
+
+サーバーは **Cloudflare Workers** の上で **Hono** を動かしていて、データベースは **D1** です。やっていることは3つだけです。
+
+1. **ランキングを集める**：cronで毎日、Hugging Face Papersの公開情報を取ってきてD1に保存します（週・月のランキングは週1回）
+2. **要旨を訳しておく**：30分ごとのcronで、Claudeの Message Batches API に要旨をまとめて送り、前回分の訳を回収してD1に保存します
+3. **アプリに返す**：アプリからのリクエストに、ランキングと論文、あれば日本語訳を付けて返します
+
+アプリが直接Hugging FaceやClaudeと話すことはなくて、間に必ず自分のAPIが入ります。なので、APIキーがアプリの中に入ることもありません。
+
+### コードの分け方
+
+コードはiOS・Android・サーバーのどれも、クリーンアーキテクチャの考え方で層を分けています。業務ルール（Domain）を中心に置いて、SwiftUIやHonoやD1のような「外側の道具」は内側に依存する形です。Claudeと一緒に書くときも、「この変更はどの層の話か」がはっきりするので、指示がしやすかったです。
+
 # 作り方：デザイン → モック → 実装
 
 ### Claude Designでデザインを作る

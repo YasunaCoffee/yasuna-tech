@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="stargazyの構成図">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#445"/></marker></defs>
+<rect width="960" height="560" fill="#FFF8E7"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#223">stargazy の構成</text>
+
+<rect x="30" y="70" width="270" height="460" rx="16" fill="#fff" stroke="#223" stroke-width="2"/>
+<text x="50" y="102" font-size="17" font-weight="700" fill="#223">スマホ（iOS / Android）</text>
+<rect x="50" y="120" width="230" height="70" rx="10" fill="#FFE08A" stroke="#223"/>
+<text x="62" y="146" font-size="14" font-weight="700" fill="#223">アプリ</text>
+<text x="62" y="170" font-size="12" fill="#223">iOS: SwiftUI ／ Android: Compose</text>
+<rect x="50" y="210" width="230" height="110" rx="10" fill="#C9F0E4" stroke="#223"/>
+<text x="62" y="236" font-size="14" font-weight="700" fill="#223">端末の中のデータ</text>
+<text x="62" y="260" font-size="12" fill="#223">単語帳・ブックマーク・メモ</text>
+<text x="62" y="280" font-size="12" fill="#223">学習の記録・設定</text>
+<text x="62" y="304" font-size="12" font-weight="700" fill="#B03060">外には送らない</text>
+<rect x="50" y="340" width="230" height="170" rx="10" fill="#E6DDFB" stroke="#223"/>
+<text x="62" y="366" font-size="14" font-weight="700" fill="#223">オンデバイス翻訳</text>
+<text x="62" y="390" font-size="12" fill="#223">llama.cpp</text>
+<text x="62" y="410" font-size="12" fill="#223">＋ PLaMo 3 Translate（GGUF）</text>
+<text x="62" y="434" font-size="12" fill="#223">英語 ⇄ 10言語</text>
+<text x="62" y="458" font-size="12" font-weight="700" fill="#B03060">翻訳する文章は外に送らない</text>
+<text x="62" y="494" font-size="11" fill="#556">モデルは初回だけダウンロード</text>
+
+<rect x="390" y="70" width="270" height="330" rx="16" fill="#fff" stroke="#223" stroke-width="2"/>
+<text x="410" y="102" font-size="17" font-weight="700" fill="#223">Cloudflare</text>
+<rect x="410" y="120" width="230" height="110" rx="10" fill="#FFD3B0" stroke="#223"/>
+<text x="422" y="146" font-size="14" font-weight="700" fill="#223">API（Workers + Hono）</text>
+<text x="422" y="170" font-size="12" fill="#223">ランキングと論文を返す</text>
+<text x="422" y="190" font-size="12" fill="#223">cron：毎日ランキングを収集</text>
+<text x="422" y="210" font-size="12" fill="#223">cron：30分ごとに翻訳バッチ</text>
+<rect x="410" y="250" width="230" height="130" rx="10" fill="#BFE3FF" stroke="#223"/>
+<text x="422" y="276" font-size="14" font-weight="700" fill="#223">D1（データベース）</text>
+<text x="422" y="300" font-size="12" fill="#223">論文・ランキング</text>
+<text x="422" y="320" font-size="12" fill="#223">要旨の日本語訳</text>
+<text x="422" y="348" font-size="12" font-weight="700" fill="#B03060">ユーザーの情報は入っていない</text>
+
+<rect x="390" y="430" width="270" height="100" rx="16" fill="#fff" stroke="#223" stroke-width="2"/>
+<text x="410" y="462" font-size="15" font-weight="700" fill="#223">翻訳モデルの配信</text>
+<text x="410" y="486" font-size="12" fill="#223">Cloudflare から配信</text>
+<text x="410" y="506" font-size="12" fill="#223">つながらないときは Hugging Face</text>
+
+<rect x="740" y="90" width="190" height="90" rx="14" fill="#fff" stroke="#223" stroke-width="2"/>
+<text x="756" y="122" font-size="13" font-weight="700" fill="#223">Hugging Face Papers</text>
+<text x="756" y="146" font-size="12" fill="#223">話題の論文のランキング</text>
+<text x="756" y="164" font-size="12" fill="#223">（公開情報）</text>
+<rect x="740" y="230" width="190" height="110" rx="14" fill="#fff" stroke="#223" stroke-width="2"/>
+<text x="756" y="262" font-size="15" font-weight="700" fill="#223">Claude API</text>
+<text x="756" y="286" font-size="12" fill="#223">Message Batches</text>
+<text x="756" y="306" font-size="12" fill="#223">Opus 5.6 で要旨を和訳</text>
+<text x="756" y="326" font-size="12" fill="#223">断られたら Opus 4.8</text>
+
+<path d="M300 150H388" stroke="#445" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="344" y="140" font-size="11" text-anchor="middle" fill="#223">ランキング</text><text x="344" y="170" font-size="11" text-anchor="middle" fill="#223">論文・訳</text>
+<path d="M388 480H282" stroke="#445" stroke-width="2" marker-end="url(#a)"/>
+<text x="336" y="470" font-size="11" text-anchor="middle" fill="#223">約573MB</text>
+<path d="M738 135H662" stroke="#445" stroke-width="2" marker-end="url(#a)"/>
+<text x="700" y="125" font-size="11" text-anchor="middle" fill="#223">収集</text>
+<path d="M660 215H700V285H738" fill="none" stroke="#445" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="835" y="362" font-size="11" text-anchor="middle" fill="#223">要旨を送る／訳を受け取る</text>
+<path d="M525 230V248" stroke="#445" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+</svg>
