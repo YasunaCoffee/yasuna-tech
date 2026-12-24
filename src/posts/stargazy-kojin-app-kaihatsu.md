@@ -55,7 +55,7 @@ https://stargazy.suyasuya.me/
 
 ### どんなアプリ？
 
-- Hugging Face Papers（いま話題の論文が集まるページ）のランキングを、日・週・月ごとに見られる
+- [Hugging Face Papers](https://huggingface.co/papers)（いま話題の論文が集まるページ）のランキングを、日・週・月ごとに見られる
 - 論文タイトルの単語をタップすると、**その論文の一文が用例として付いたまま** 単語帳に入る
 - 英→日、日→英のドリルで覚える
 - 1日3語の目標と連続学習の記録
@@ -98,6 +98,12 @@ https://stargazy.suyasuya.me/
 ### PLaMo 3 Translateを端末に入れたかった
 
 技術選定でいちばんやりたかったのが、**PFN（Preferred Networks）のAI翻訳モデル「PLaMo 3 Translate」をオンデバイスでアプリに組み込む** ことでした。オンデバイスというのは、サーバーに送らずにスマホの中だけでAIを動かすことです。論文の要旨や用例を、端末の中だけで翻訳する。翻訳する文章は外に送らない。
+
+アプリで使っているのは、Hugging Faceで公開されているGGUF版（0.8b）です。
+
+```linkcard
+https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF
+```
 
 llama.cpp（手元の端末でLLMを動かすためのライブラリ）を組み込んで、シミュレーターで実際に翻訳が動いたときは本当にうれしかったです。Claudeと一緒に「動いた！」となった瞬間でした。
 

@@ -2,7 +2,7 @@
   "https://muilab.com/": {
     "url": "https://muilab.com/",
     "title": "mui Lab",
-    "description": "mui Lab is a calm technology™ startup based in Kyoto, Japan. Our aim is to create harmony among technology, people and nature.",
+    "description": "mui Labは京都に拠点を置くスタートアップです。Calm Technology™の設計思想に基づき、人と人、人と自然が調和する暮らしを実現するための製品やサービスを開発しています。",
     "image": "https://muilab.com/image/common/og.jpg",
     "siteName": "mui Lab"
   },
@@ -180,5 +180,12 @@
     "description": "Hugging Face Papersのランキングで話題のAI論文を見つけて、知らない単語はタップで単語帳へ。論文の一文がそのまま用例になる英単語アプリ（iOS / Android）。",
     "image": "https://stargazy.suyasuya.me/img/og.png?v=f5e9426e",
     "siteName": "stargazy"
+  },
+  "https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF": {
+    "url": "https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF",
+    "title": "pfnet/plamo-3-translate-0.8b-GGUF · Hugging Face",
+    "description": "Translation model with 0.9B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/pfnet/plamo-3-translate-0.8b-GGUF.png",
+    "siteName": "huggingface.co"
   }
 }
