@@ -73,7 +73,7 @@ https://stargazy.suyasuya.me/
 
 iOSはSwiftUI、AndroidはKotlinとJetpack Composeで、それぞれネイティブで書いています。単語帳やブックマークなどのデータは端末の中に保存します。
 
-オンデバイス翻訳は、**llama.cpp** をアプリに組み込んで、**PLaMo 3 Translate** のGGUF版を動かしています。iOSとAndroidで同じリビジョンのllama.cppを使っていて、AndroidはJNI（C++）経由で呼んでいます。
+オンデバイス翻訳は、**PLaMo 3 Translate** のGGUF版を動かしています。iOSとAndroidで同じリビジョンのllama.cppを使っていて、AndroidはJNI（C++）経由で呼んでいます。
 
 ### サーバー（Cloudflare Workers + D1）
 
