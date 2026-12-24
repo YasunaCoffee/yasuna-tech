@@ -131,7 +131,7 @@ iOSはSwiftUI、AndroidはKotlinとJetpack Composeで、それぞれネイティ
 https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF
 ```
 
-llama.cpp（手元の端末でLLMを動かすためのライブラリ）を組み込んで、シミュレーターで実際に翻訳が動いたときは本当にうれしかったです。Claudeと一緒に「動いた！」となった瞬間でした。
+llama.cpp（手元の端末でLLMを動かすためのライブラリ）を組み込んで、シミュレーターで実際に翻訳が動いたときは本当にうれしかったです。
 
 <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><img src="/img/stargazy/shot-05-on-device-translation.webp" alt="端末内のAIで翻訳している画面" style="width:40%;height:auto" loading="lazy"></div>
 
