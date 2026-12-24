@@ -21,7 +21,7 @@ image: "/img/stargazy/feature-graphic.png"
 
 この記事は [**LLM活用アドベントカレンダー2026**](https://qiita.com/advent-calendar/2026/llm)（Qiita）の12月24日の記事です。
 
-今回は、**AI論文で英単語を覚えるアプリ「stargazy」を、はじめての個人アプリ開発として作りました**。
+今回は、**AI論文で英単語を覚えるアプリ「stargazy」を、はじめての個人モバイルアプリ開発として作りました**。
 
 ![stargazyのフィーチャーグラフィック。ニシンパイのマスコットとアプリ名](/img/stargazy/feature-graphic.png)
 
