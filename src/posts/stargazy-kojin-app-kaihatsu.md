@@ -39,7 +39,7 @@ https://stargazy.suyasuya.me/testers/
 
 # はじめに
 
-## なんでこのアプリを作ったの？
+### なんでこのアプリを作ったの？
 
 2027年の目標が3つあります。
 
@@ -53,7 +53,7 @@ https://stargazy.suyasuya.me/testers/
 
 ![フェルトっぽい質感のパイのマスコット。青い目がちょこんとついている](/img/stargazy/mascot.png)
 
-## どんなアプリ？
+### どんなアプリ？
 
 - Hugging Face Papers（いま話題の論文が集まるページ）のランキングを、日・週・月ごとに見られる
 - 論文タイトルの単語をタップすると、**その論文の一文が用例として付いたまま** 単語帳に入る
@@ -65,7 +65,7 @@ https://stargazy.suyasuya.me/testers/
 
 # 作り方：デザイン → モック → 実装
 
-## Claude Designでデザインを作る
+### Claude Designでデザインを作る
 
 いきなりコードを書かずに、まず **Claude Design** でデザイン案を出しまくりました。
 
@@ -77,17 +77,17 @@ https://stargazy.suyasuya.me/testers/
 
 **案を並べて見比べてから決められる** のがとてもよかったです。頭の中で1案だけ温めていたら、たぶん最初の選書アプリのまま作っていたと思います。
 
-## モックを作ってからデザインを決める
+### モックを作ってからデザインを決める
 
 デザインが決まったら、Webで動くモックを作って触ってみて、そこから細部を詰めました。リポジトリの最初のコミットは10月27日で、その日のうちに仕様書とWebのプロトタイプまで入っています。
 
-## キャラクターの差分はCodexで
+### キャラクターの差分はCodexで
 
 マスコットのパイは、表情や色の差分をCodexで作りました。にっこり顔、ミント、ピンク、パープル。ドリルの正解やLPのあちこちに出てきます。
 
 <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><img src="/img/stargazy/pie-happy.webp" alt="にっこり顔のパイ" style="width:23%;height:auto" loading="lazy"><img src="/img/stargazy/pie-mint.webp" alt="ミント色のパイ" style="width:23%;height:auto" loading="lazy"><img src="/img/stargazy/pie-pink.webp" alt="ピンク色のパイ" style="width:23%;height:auto" loading="lazy"><img src="/img/stargazy/pie-purple.webp" alt="パープル色のパイ" style="width:23%;height:auto" loading="lazy"></div>
 
-## 実装はClaudeと一緒に、iOSとAndroidを同時に
+### 実装はClaudeと一緒に、iOSとAndroidを同時に
 
 実装はClaude Codeと一緒にやりました。iOS（SwiftUI）、Android、それにサーバー（Cloudflare Workers + D1）。
 
@@ -95,7 +95,7 @@ https://stargazy.suyasuya.me/testers/
 
 # いちばん大変だったところ：オンデバイスAI翻訳
 
-## PLaMo 3 Translateを端末に入れたかった
+### PLaMo 3 Translateを端末に入れたかった
 
 技術選定でいちばんやりたかったのが、**PFN（Preferred Networks）のAI翻訳モデル「PLaMo 3 Translate」をオンデバイスでアプリに組み込む** ことでした。オンデバイスというのは、サーバーに送らずにスマホの中だけでAIを動かすことです。論文の要旨や用例を、端末の中だけで翻訳する。翻訳する文章は外に送らない。
 
@@ -103,7 +103,7 @@ llama.cpp（手元の端末でLLMを動かすためのライブラリ）を組�
 
 <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><img src="/img/stargazy/shot-05-on-device-translation.webp" alt="端末内のAIで翻訳している画面" style="width:40%;height:auto" loading="lazy"></div>
 
-## 実機で使ってみたら、ダウンロードが1時間
+### 実機で使ってみたら、ダウンロードが1時間
 
 GoogleとAppleのデベロッパー登録をしてお金を払って、まずAndroidでテストリリースしました。自分もテスターの一人としてストアから入れてみたところ……
 
@@ -115,7 +115,7 @@ GoogleとAppleのデベロッパー登録をしてお金を払って、まずAnd
 
 実は11月にはアプリはほぼできていたんですが、ここで手が止まってしまって、**そのまま1か月経ちました**。
 
-## もう一回アプリを見直してみた
+### もう一回アプリを見直してみた
 
 12月になって、もう一回アプリを開いてみました。そこで気づいたのは、
 
@@ -123,7 +123,7 @@ GoogleとAppleのデベロッパー登録をしてお金を払って、まずAnd
 
 翻訳がほしいのは主に「ランキングに載った論文の要旨」です。それなら、ユーザーの端末で毎回訳さなくても、**サーバーで先に訳しておけばいい**。
 
-## Claudeのバッチ処理で要旨を先に訳しておく
+### Claudeのバッチ処理で要旨を先に訳しておく
 
 Claudeの **Maxプラン** を契約していると、毎月 **100ドル分のAPIクレジット** がもらえます。この枠を使って、ランキングに載った論文の要旨を **Message Batches API** で日本語に訳しておくことにしました。Batches APIは、リクエストをまとめて送っておいて、あとで結果を受け取る仕組みです。すぐに返事はもらえませんが、そのぶん料金が半額になります。「朝までに訳せていればいい」今回の用途にぴったりでした。
 
@@ -136,7 +136,7 @@ Claudeの **Maxプラン** を契約していると、毎月 **100ドル分のAP
 
 ちなみに、残りの数本はモデルの **refusal**（安全のための応答拒否）でした。暗号解析やフロンティアLLMを扱う論文の要旨で、同じモデルに何度送っても断られます。Batch APIではサーバー側のフォールバックが使えないので、**断られた論文だけ Claude Opus 4.8 に送り直す** 仕組みを入れました。試しに4本送ったら、4本とも1回で訳せました。LLMを本番で回すと、こういうところで設計の手触りが出てきて面白いです。
 
-## いい塩梅にした
+### いい塩梅にした
 
 最終的にこうなりました。
 
@@ -154,13 +154,13 @@ Claudeの **Maxプラン** を契約していると、毎月 **100ドル分のAP
 
 アプリ開発ならではの大変さは、だいたいストアから来ました。
 
-## Apple Developer Programが通らない
+### Apple Developer Programが通らない
 
 お金を払ったのに、**2週間くらい承認されないまま止まっていました**。問い合わせをしてやっと通過。その間、iOSの配布は何もできませんでした。
 
 同じように止まっている人は、待たずに早めに問い合わせてみるのがよさそうです。
 
-## Androidは12人のテスターが必要
+### Androidは12人のテスターが必要
 
 Google Playの個人デベロッパーは、製品版を出す前に **12人以上のテスターがクローズドテストに14日間参加している** 必要があります。このために、テスター募集用のLPも作りました。
 
