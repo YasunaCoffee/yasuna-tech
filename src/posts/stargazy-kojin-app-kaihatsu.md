@@ -206,8 +206,6 @@ https://buymeacoffee.com/yasunacoffee
 
 感想は、あればうれしいですが、なくても大丈夫です。入れておいてもらえるだけでとても助かります。下のページから、テスター募集のページに進めます。
 
-![stargazyのテスター募集のバナー](/img/stargazy/og-testers.png)
-
 ```linkcard
 https://stargazy.suyasuya.me/
 ```
